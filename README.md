@@ -1,13 +1,23 @@
-# Full Stack Developer Capstone
+# Best Cars Dealership Application
 
-- **Repository name:** fullstack_developer_capstone
-- **Project name:** Full Stack Developer Capstone - Car Dealership Review Application
+## Project Name
+Best Cars Dealership Full Stack Application
 
-## Mô tả
-Ứng dụng web đại lý xe hơi: xem danh sách đại lý, lọc theo bang, đăng nhập/đăng ký và đăng đánh giá cho đại lý.
+## Repository Name
+xrwvm-fullstack_developer_capstone
 
-## Công nghệ
-- Django (backend)
-- React (frontend)
-- Node.js/Express và MongoDB (dữ liệu đại lý và đánh giá)
-- Docker, GitHub Actions (CI/CD)
+## Project Description
+This project is part of the IBM Full Stack Application Development Capstone Project.
+It is a full stack car dealership platform built with Django and React, where users
+can browse dealerships, filter by state, read reviews and post their own reviews.
+
+## Author
+Nguyễn Tiến Vinh (GitHub: ntvtienvinh1-ai)
+
+## Technologies Used
+- Python, Django
+- HTML, CSS, Bootstrap, JavaScript
+- React
+- Node.js, Express, MongoDB
+- Docker
+- GitHub Actions
