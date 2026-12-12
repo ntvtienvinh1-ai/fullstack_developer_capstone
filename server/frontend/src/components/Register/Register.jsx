@@ -1,5 +1,3 @@
-cd /workspaces/fullstack_developer_capstone
-cat > server/frontend/src/components/Register/Register.jsx << 'EOF'
 import React, { useState } from "react";
 
 const Register = () => {
@@ -173,4 +171,3 @@ const Register = () => {
 };
 
 export default Register;
-EOF
