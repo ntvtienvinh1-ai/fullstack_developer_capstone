@@ -4,7 +4,7 @@
 Best Cars Dealership Full Stack Application
 
 ## Repository Name
-xrwvm-fullstack_developer_capstone
+fullstack_developer_capstone
 
 ## Project Description
 This project is part of the IBM Full Stack Application Development Capstone Project.
